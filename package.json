@@ -1,0 +1,13 @@
+{
+  "name": "express-web-app",
+  "version": "1.0.0",
+  "description": "A web application with three pages and time-based access control",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ejs": "^3.1.9"
+  }
+}
